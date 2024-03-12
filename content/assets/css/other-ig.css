@@ -1,6 +1,6 @@
 /* FHIR family-specific colors */
 :root {
-  --navbar-bg-color: #EA7125; /* 2. Header container color */
-  --footer-container-bg-color: #EA7125; /* 4. Footer container color */
+  --navbar-bg-color: #D36621; /* 2. Header container color */
+  --footer-container-bg-color: #D36621; /* 4. Footer container color */
   --btn-hover-color: #EA4105;  /* 6. Menu button hover color */
 }
